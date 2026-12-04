@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Huawei Stick VPN</string>
+    <string name="app_subtitle">Rootless USB PPP tunnel</string>
+    <string name="notification_channel_name">USB Modem VPN</string>
+    <string name="notification_title">Huawei Stick VPN</string>
+    <string name="notification_connecting">Connecting modem…</string>
+    <string name="notification_connected">Connected: %1$s</string>
+    <string name="action_disconnect">Disconnect</string>
+
+    <!-- Phases -->
+    <string name="phase_disconnected">Disconnected</string>
+    <string name="phase_waiting_perm">Waiting for permissions</string>
+    <string name="phase_mode_switching">Switching USB mode (ModeSwitch)</string>
+    <string name="phase_init_at">Initializing modem (AT)</string>
+    <string name="phase_dialing">Dialing (*99#)</string>
+    <string name="phase_ppp">Negotiating PPP (LCP / Auth / IPCP)</string>
+    <string name="phase_connected">Connected (VPN active)</string>
+    <string name="phase_error">Error</string>
+
+    <!-- Modem Modes -->
+    <string name="mode_none">Modem not detected</string>
+    <string name="mode_mass_storage">CD-ROM / Storage (needs ModeSwitch)</string>
+    <string name="mode_stick_serial">Stick mode (PPP / AT ports ready)</string>
+    <string name="mode_hilink">HiLink mode (CDC-ECM / RNDIS)</string>
+
+    <!-- UI Labels -->
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_usb">USB</string>
+    <string name="label_rx">Download (DL)</string>
+    <string name="label_tx">Upload (UL)</string>
+    <string name="settings_title">Carrier &amp; APN Settings</string>
+    <string name="settings_hide">Hide</string>
+    <string name="settings_show">Show</string>
+    <string name="preset_mts">MTS</string>
+    <string name="preset_beeline">Beeline</string>
+    <string name="preset_megafon">MegaFon</string>
+    <string name="preset_tele2">Tele2</string>
+    <string name="preset_yota">Yota</string>
+    <string name="hint_apn">APN (Access Point)</string>
+    <string name="hint_dial">Dial (*99#)</string>
+    <string name="hint_pin">SIM PIN</string>
+    <string name="hint_user">Username</string>
+    <string name="hint_pass">Password</string>
+    <string name="hint_dns">Custom DNS (1.1.1.1)</string>
+    <string name="hint_port">USB port (-1=Auto)</string>
+    <string name="btn_save_config">Save settings</string>
+    <string name="logs_title">AT / PPP Log</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_clear">Clear</string>
+    <string name="logs_placeholder">Waiting for USB OTG modem…</string>
+
+    <!-- Info formats & toasts -->
+    <string name="info_model">Model: %1$s</string>
+    <string name="info_operator">Carrier: %1$s</string>
+    <string name="info_network">Network: %1$s</string>
+    <string name="info_signal">Signal: %1$d dBm (CSQ %2$d)</string>
+    <string name="info_ip">IP: %1$s</string>
+    <string name="info_dns">DNS: %1$s</string>
+    <string name="info_ports">Ports: %1$s</string>
+    <string name="other_usb_devices">Other USB devices: %1$d</string>
+
+    <string name="toast_vpn_denied">VPN permission was denied</string>
+    <string name="toast_usb_denied">USB access was denied</string>
+    <string name="toast_settings_saved">Settings saved</string>
+    <string name="toast_logs_copied">Logs copied</string>
+    <string name="toast_connect_otg">Connect Huawei modem via OTG</string>
+    <string name="toast_hilink_unsupported">HiLink (CDC/RNDIS) detected. This mode does not use PPP stick.</string>
+
+    <!-- Errors / Statuses -->
+    <string name="err_modem_not_found">Huawei USB modem (VID 12D1) not found</string>
+    <string name="err_no_usb_perm">No USB permission for %1$s</string>
+    <string name="err_hilink_mode">HiLink mode detected (%1$s). HiLink works as Ethernet (192.168.8.1), not PPP stick.</string>
+    <string name="err_modeswitch_send">Failed to send USB ModeSwitch command</string>
+    <string name="err_modeswitch_timeout">Modem did not switch to Stick mode within 15s</string>
+    <string name="err_no_usb_perm_after">USB permission not granted after ModeSwitch</string>
+    <string name="err_no_serial_ifaces">No serial USB interfaces found on %1$s</string>
+    <string name="err_no_port_selected">Modem port not selected</string>
+    <string name="err_open_port">Failed to open USB interface #%1$d</string>
+    <string name="err_usb_lost">USB connection lost</string>
+    <string name="err_usb_detached">Modem disconnected from USB</string>
+    <string name="err_vpn_create">Failed to create VpnService TUN interface</string>
+    <string name="err_ppp_ended">PPP session ended</string>
+    <string name="err_cancelled">Cancelled by user</string>
+    <string name="err_at_no_reply">Modem does not reply to AT commands (try changing USB port index in settings)</string>
+    <string name="err_pin_required">SIM PIN required (enter it in settings)</string>
+    <string name="err_pin_wrong">Invalid SIM PIN or unlock error: %1$s</string>
+    <string name="err_sim_missing">SIM card missing or unavailable (%1$s)</string>
+    <string name="err_apn_config">APN configuration error (%1$s): %2$s</string>
+    <string name="err_dial_send">Failed to send dial command %1$s</string>
+    <string name="err_dial_rejected">Modem rejected call: %1$s</string>
+    <string name="err_dial_timeout">Timed out waiting for CONNECT (check APN and signal)</string>
+    <string name="err_lcp_timeout">LCP negotiation timed out</string>
+    <string name="err_pap_timeout">PAP authentication timed out</string>
+    <string name="err_ipcp_timeout">Timed out obtaining IP via IPCP</string>
+    <string name="err_lcp_terminated">Modem closed PPP connection (LCP Terminate)</string>
+    <string name="err_pap_failed">PAP authentication failed (check username/password or APN)</string>
+    <string name="err_chap_failed">CHAP authentication failed</string>
+    <string name="err_ipcp_closed">Modem closed IPCP channel</string>
+    <string name="err_no_ipv4">Carrier did not assign an IPv4 address</string>
+</resources>

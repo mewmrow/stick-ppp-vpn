@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Huawei Stick VPN</string>
+    <string name="app_subtitle">USB PPP туннель без root</string>
+    <string name="notification_channel_name">USB Модем VPN</string>
+    <string name="notification_title">Huawei Stick VPN</string>
+    <string name="notification_connecting">Подключение модема…</string>
+    <string name="notification_connected">Подключено: %1$s</string>
+    <string name="action_disconnect">Отключить</string>
+
+    <!-- Phases -->
+    <string name="phase_disconnected">Отключено</string>
+    <string name="phase_waiting_perm">Ожидание разрешений</string>
+    <string name="phase_mode_switching">Переключение USB-режима (ModeSwitch)</string>
+    <string name="phase_init_at">Инициализация модема (AT)</string>
+    <string name="phase_dialing">Набор номера (*99#)</string>
+    <string name="phase_ppp">Согласование PPP (LCP / Auth / IPCP)</string>
+    <string name="phase_connected">Подключено (VPN активен)</string>
+    <string name="phase_error">Ошибка</string>
+
+    <!-- Modem Modes -->
+    <string name="mode_none">Модем не обнаружен</string>
+    <string name="mode_mass_storage">CD-ROM / Накопитель (требует ModeSwitch)</string>
+    <string name="mode_stick_serial">Stick-режим (PPP / AT-порты готовы)</string>
+    <string name="mode_hilink">HiLink-режим (CDC-ECM / RNDIS)</string>
+
+    <!-- UI Labels -->
+    <string name="btn_connect">Подключить</string>
+    <string name="btn_disconnect">Отключить</string>
+    <string name="btn_usb">USB</string>
+    <string name="label_rx">Приём (DL)</string>
+    <string name="label_tx">Отдача (UL)</string>
+    <string name="settings_title">Настройки оператора и APN</string>
+    <string name="settings_hide">Скрыть</string>
+    <string name="settings_show">Открыть</string>
+    <string name="preset_mts">МТС</string>
+    <string name="preset_beeline">Билайн</string>
+    <string name="preset_megafon">МегаФон</string>
+    <string name="preset_tele2">Tele2</string>
+    <string name="preset_yota">Yota</string>
+    <string name="hint_apn">APN (точка доступа)</string>
+    <string name="hint_dial">Номер (*99#)</string>
+    <string name="hint_pin">PIN SIM</string>
+    <string name="hint_user">Логин</string>
+    <string name="hint_pass">Пароль</string>
+    <string name="hint_dns">Свой DNS (1.1.1.1)</string>
+    <string name="hint_port">USB порт (-1=Авто)</string>
+    <string name="btn_save_config">Сохранить настройки</string>
+    <string name="logs_title">Журнал AT / PPP</string>
+    <string name="btn_copy">Копировать</string>
+    <string name="btn_clear">Очистить</string>
+    <string name="logs_placeholder">Ожидание подключения модема по OTG…</string>
+
+    <!-- Info formats & toasts -->
+    <string name="info_model">Модель: %1$s</string>
+    <string name="info_operator">Оператор: %1$s</string>
+    <string name="info_network">Сеть: %1$s</string>
+    <string name="info_signal">Сигнал: %1$d dBm (CSQ %2$d)</string>
+    <string name="info_ip">IP: %1$s</string>
+    <string name="info_dns">DNS: %1$s</string>
+    <string name="info_ports">Порты: %1$s</string>
+    <string name="other_usb_devices">Другие USB устройства: %1$d</string>
+
+    <string name="toast_vpn_denied">Не выдано разрешение на VPN</string>
+    <string name="toast_usb_denied">Доступ к USB отклонён</string>
+    <string name="toast_settings_saved">Настройки сохранены</string>
+    <string name="toast_logs_copied">Лог скопирован</string>
+    <string name="toast_connect_otg">Подключите модем Huawei через OTG</string>
+    <string name="toast_hilink_unsupported">Обнаружен HiLink (CDC/RNDIS). Этот режим не использует PPP-стик.</string>
+
+    <!-- Errors / Statuses -->
+    <string name="err_modem_not_found">USB модем Huawei (VID 12D1) не найден</string>
+    <string name="err_no_usb_perm">Не получено разрешение USB для %1$s</string>
+    <string name="err_hilink_mode">Обнаружен режим HiLink (%1$s). HiLink работает как Ethernet (192.168.8.1), а не через PPP-стик.</string>
+    <string name="err_modeswitch_send">Не удалось отправить команду USB ModeSwitch</string>
+    <string name="err_modeswitch_timeout">Модем не переключился в Stick-режим за 15 сек</string>
+    <string name="err_no_usb_perm_after">Не выдано USB-разрешение после ModeSwitch</string>
+    <string name="err_no_serial_ifaces">Не найдены последовательные USB интерфейсы на %1$s</string>
+    <string name="err_no_port_selected">Не выбран порт модема</string>
+    <string name="err_open_port">Не удалось открыть USB интерфейс #%1$d</string>
+    <string name="err_usb_lost">USB соединение потеряно</string>
+    <string name="err_usb_detached">Модем отключен от USB</string>
+    <string name="err_vpn_create">Не удалось создать VpnService TUN интерфейс</string>
+    <string name="err_ppp_ended">PPP сессия завершена</string>
+    <string name="err_cancelled">Отменено пользователем</string>
+    <string name="err_at_no_reply">Модем не отвечает на AT-команды (попробуйте сменить индекс интерфейса в настройках)</string>
+    <string name="err_pin_required">Требуется PIN-код SIM-карты (укажите в настройках)</string>
+    <string name="err_pin_wrong">Неверный PIN-код SIM или ошибка разблокировки: %1$s</string>
+    <string name="err_sim_missing">SIM-карта не обнаружена или недоступна (%1$s)</string>
+    <string name="err_apn_config">Ошибка настройки APN (%1$s): %2$s</string>
+    <string name="err_dial_send">Не удалось отправить команду набора %1$s</string>
+    <string name="err_dial_rejected">Модем отклонил вызов: %1$s</string>
+    <string name="err_dial_timeout">Таймаут ожидания CONNECT от модема (проверьте APN и сигнал сети)</string>
+    <string name="err_lcp_timeout">Таймаут LCP-согласования с модемом</string>
+    <string name="err_pap_timeout">Таймаут PAP-авторизации</string>
+    <string name="err_ipcp_timeout">Таймаут получения IP-адреса по IPCP</string>
+    <string name="err_lcp_terminated">Модем завершил PPP соединение (LCP Terminate)</string>
+    <string name="err_pap_failed">Ошибка PAP-авторизации (проверьте логин/пароль или APN)</string>
+    <string name="err_chap_failed">Ошибка CHAP-авторизации</string>
+    <string name="err_ipcp_closed">Модем закрыл IPCP-канал</string>
+    <string name="err_no_ipv4">Оператор не выдал IPv4 адрес</string>
+</resources>
